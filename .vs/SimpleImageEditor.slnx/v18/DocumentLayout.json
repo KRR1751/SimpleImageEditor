@@ -1,0 +1,248 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Kristian\\source\\repos\\SimpleImageEditor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{823602BB-DF1F-4A7E-8E88-7B2154DC13A4}|SimpleImageEditor.vbproj|C:\\Users\\Kristian\\source\\repos\\SimpleImageEditor\\projectform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{823602BB-DF1F-4A7E-8E88-7B2154DC13A4}|SimpleImageEditor.vbproj|solutionrelative:projectform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{823602BB-DF1F-4A7E-8E88-7B2154DC13A4}|SimpleImageEditor.vbproj|C:\\Users\\Kristian\\source\\repos\\SimpleImageEditor\\startform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{823602BB-DF1F-4A7E-8E88-7B2154DC13A4}|SimpleImageEditor.vbproj|solutionrelative:startform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{823602BB-DF1F-4A7E-8E88-7B2154DC13A4}|SimpleImageEditor.vbproj|C:\\Users\\Kristian\\source\\repos\\SimpleImageEditor\\stockicons.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{823602BB-DF1F-4A7E-8E88-7B2154DC13A4}|SimpleImageEditor.vbproj|solutionrelative:stockicons.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{823602BB-DF1F-4A7E-8E88-7B2154DC13A4}|SimpleImageEditor.vbproj|C:\\Users\\Kristian\\source\\repos\\SimpleImageEditor\\maineditor.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{823602BB-DF1F-4A7E-8E88-7B2154DC13A4}|SimpleImageEditor.vbproj|solutionrelative:maineditor.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{823602BB-DF1F-4A7E-8E88-7B2154DC13A4}|SimpleImageEditor.vbproj|c:\\users\\kristian\\source\\repos\\simpleimageeditor\\maineditor.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{823602BB-DF1F-4A7E-8E88-7B2154DC13A4}|SimpleImageEditor.vbproj|solutionrelative:maineditor.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{823602BB-DF1F-4A7E-8E88-7B2154DC13A4}|SimpleImageEditor.vbproj|C:\\Users\\Kristian\\source\\repos\\SimpleImageEditor\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{823602BB-DF1F-4A7E-8E88-7B2154DC13A4}|SimpleImageEditor.vbproj|solutionrelative:form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{823602BB-DF1F-4A7E-8E88-7B2154DC13A4}|SimpleImageEditor.vbproj|C:\\Users\\Kristian\\source\\repos\\SimpleImageEditor\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{823602BB-DF1F-4A7E-8E88-7B2154DC13A4}|SimpleImageEditor.vbproj|solutionrelative:form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{823602BB-DF1F-4A7E-8E88-7B2154DC13A4}|SimpleImageEditor.vbproj|C:\\Users\\Kristian\\source\\repos\\SimpleImageEditor\\projectform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{823602BB-DF1F-4A7E-8E88-7B2154DC13A4}|SimpleImageEditor.vbproj|solutionrelative:projectform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{823602BB-DF1F-4A7E-8E88-7B2154DC13A4}|SimpleImageEditor.vbproj|C:\\Users\\Kristian\\source\\repos\\SimpleImageEditor\\transformdialogs.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{823602BB-DF1F-4A7E-8E88-7B2154DC13A4}|SimpleImageEditor.vbproj|solutionrelative:transformdialogs.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{823602BB-DF1F-4A7E-8E88-7B2154DC13A4}|SimpleImageEditor.vbproj|C:\\Users\\Kristian\\source\\repos\\SimpleImageEditor\\previewform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{823602BB-DF1F-4A7E-8E88-7B2154DC13A4}|SimpleImageEditor.vbproj|solutionrelative:previewform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{823602BB-DF1F-4A7E-8E88-7B2154DC13A4}|SimpleImageEditor.vbproj|C:\\Users\\Kristian\\source\\repos\\SimpleImageEditor\\previewform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{823602BB-DF1F-4A7E-8E88-7B2154DC13A4}|SimpleImageEditor.vbproj|solutionrelative:previewform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|SimpleImageEditor||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{823602BB-DF1F-4A7E-8E88-7B2154DC13A4}|SimpleImageEditor.vbproj|C:\\Users\\Kristian\\source\\repos\\SimpleImageEditor\\form1.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{823602BB-DF1F-4A7E-8E88-7B2154DC13A4}|SimpleImageEditor.vbproj|solutionrelative:form1.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProjectForm.vb",
+              "DocumentMoniker": "C:\\Users\\Kristian\\source\\repos\\SimpleImageEditor\\ProjectForm.vb",
+              "RelativeDocumentMoniker": "ProjectForm.vb",
+              "ToolTip": "C:\\Users\\Kristian\\source\\repos\\SimpleImageEditor\\ProjectForm.vb",
+              "RelativeToolTip": "ProjectForm.vb",
+              "ViewState": "AgIAAF4CAAAAAAAAAAAYwGQCAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-12-03T23:28:13.346Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PreviewForm.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\Kristian\\source\\repos\\SimpleImageEditor\\PreviewForm.vb",
+              "RelativeDocumentMoniker": "PreviewForm.vb",
+              "ToolTip": "C:\\Users\\Kristian\\source\\repos\\SimpleImageEditor\\PreviewForm.vb [Design]",
+              "RelativeToolTip": "PreviewForm.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-12-06T20:47:47.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProjectForm.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\Kristian\\source\\repos\\SimpleImageEditor\\ProjectForm.vb",
+              "RelativeDocumentMoniker": "ProjectForm.vb",
+              "ToolTip": "C:\\Users\\Kristian\\source\\repos\\SimpleImageEditor\\ProjectForm.vb [Design]",
+              "RelativeToolTip": "ProjectForm.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-12-08T01:11:54.488Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainEditor.vb",
+              "DocumentMoniker": "C:\\Users\\Kristian\\source\\repos\\SimpleImageEditor\\MainEditor.vb",
+              "RelativeDocumentMoniker": "MainEditor.vb",
+              "ToolTip": "C:\\Users\\Kristian\\source\\repos\\SimpleImageEditor\\MainEditor.vb",
+              "RelativeToolTip": "MainEditor.vb",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAhwF0AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-12-04T00:12:06.431Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StartForm.vb",
+              "DocumentMoniker": "C:\\Users\\Kristian\\source\\repos\\SimpleImageEditor\\StartForm.vb",
+              "RelativeDocumentMoniker": "StartForm.vb",
+              "ToolTip": "C:\\Users\\Kristian\\source\\repos\\SimpleImageEditor\\StartForm.vb",
+              "RelativeToolTip": "StartForm.vb",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAcwFEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-12-05T14:56:11.7Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StockIcons.vb",
+              "DocumentMoniker": "C:\\Users\\Kristian\\source\\repos\\SimpleImageEditor\\StockIcons.vb",
+              "RelativeDocumentMoniker": "StockIcons.vb",
+              "ToolTip": "C:\\Users\\Kristian\\source\\repos\\SimpleImageEditor\\StockIcons.vb",
+              "RelativeToolTip": "StockIcons.vb",
+              "ViewState": "AgIAABMAAAAAAAAAAAAvwCwAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-09-23T12:23:00.272Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainEditor.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\Kristian\\source\\repos\\SimpleImageEditor\\MainEditor.vb",
+              "RelativeDocumentMoniker": "MainEditor.vb",
+              "ToolTip": "C:\\Users\\Kristian\\source\\repos\\SimpleImageEditor\\MainEditor.vb [Design]",
+              "RelativeToolTip": "MainEditor.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-12-19T14:51:59.702Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PreviewForm.vb",
+              "DocumentMoniker": "C:\\Users\\Kristian\\source\\repos\\SimpleImageEditor\\PreviewForm.vb",
+              "RelativeDocumentMoniker": "PreviewForm.vb",
+              "ToolTip": "C:\\Users\\Kristian\\source\\repos\\SimpleImageEditor\\PreviewForm.vb",
+              "RelativeToolTip": "PreviewForm.vb",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAnwHwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-12-05T22:17:57.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\Users\\Kristian\\source\\repos\\SimpleImageEditor\\Form1.vb",
+              "RelativeDocumentMoniker": "Form1.vb",
+              "ToolTip": "C:\\Users\\Kristian\\source\\repos\\SimpleImageEditor\\Form1.vb",
+              "RelativeToolTip": "Form1.vb",
+              "ViewState": "AgIAANIWAAAAAAAAAAApwCMXAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-09-23T10:50:44.016Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\Kristian\\source\\repos\\SimpleImageEditor\\Form1.vb",
+              "RelativeDocumentMoniker": "Form1.vb",
+              "ToolTip": "C:\\Users\\Kristian\\source\\repos\\SimpleImageEditor\\Form1.vb [Design]",
+              "RelativeToolTip": "Form1.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-12-03T17:46:33.531Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TransformDialogs.vb",
+              "DocumentMoniker": "C:\\Users\\Kristian\\source\\repos\\SimpleImageEditor\\TransformDialogs.vb",
+              "RelativeDocumentMoniker": "TransformDialogs.vb",
+              "ToolTip": "C:\\Users\\Kristian\\source\\repos\\SimpleImageEditor\\TransformDialogs.vb",
+              "RelativeToolTip": "TransformDialogs.vb",
+              "ViewState": "AgIAAGICAAAAAAAAAAAIwGwCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-12-06T23:37:07.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SimpleImageEditor",
+              "DocumentMoniker": "C:\\Users\\Kristian\\source\\repos\\SimpleImageEditor\\SimpleImageEditor.vbproj",
+              "RelativeDocumentMoniker": "SimpleImageEditor.vbproj",
+              "ToolTip": "C:\\Users\\Kristian\\source\\repos\\SimpleImageEditor\\SimpleImageEditor.vbproj",
+              "RelativeToolTip": "SimpleImageEditor.vbproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-03T17:58:47.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Form1.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\Kristian\\source\\repos\\SimpleImageEditor\\Form1.Designer.vb",
+              "RelativeDocumentMoniker": "Form1.Designer.vb",
+              "ToolTip": "C:\\Users\\Kristian\\source\\repos\\SimpleImageEditor\\Form1.Designer.vb",
+              "RelativeToolTip": "Form1.Designer.vb",
+              "ViewState": "AgIAABoDAAAAAAAAAAAEwBoDAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-12-03T17:48:49.509Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

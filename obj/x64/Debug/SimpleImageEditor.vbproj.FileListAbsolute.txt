@@ -1,0 +1,16 @@
+C:\Users\Kristian\source\repos\SimpleImageEditor\bin\x64\Debug\SimpleImageEditor.exe.config
+C:\Users\Kristian\source\repos\SimpleImageEditor\bin\x64\Debug\SimpleImageEditor.exe
+C:\Users\Kristian\source\repos\SimpleImageEditor\bin\x64\Debug\SimpleImageEditor.pdb
+C:\Users\Kristian\source\repos\SimpleImageEditor\bin\x64\Debug\SimpleImageEditor.xml
+C:\Users\Kristian\source\repos\SimpleImageEditor\obj\x64\Debug\SimpleImageEditor.vbproj.AssemblyReference.cache
+C:\Users\Kristian\source\repos\SimpleImageEditor\obj\x64\Debug\SimpleImageEditor.Form1.resources
+C:\Users\Kristian\source\repos\SimpleImageEditor\obj\x64\Debug\SimpleImageEditor.Resources.resources
+C:\Users\Kristian\source\repos\SimpleImageEditor\obj\x64\Debug\SimpleImageEditor.vbproj.GenerateResource.cache
+C:\Users\Kristian\source\repos\SimpleImageEditor\obj\x64\Debug\SimpleImageEditor.vbproj.CoreCompileInputs.cache
+C:\Users\Kristian\source\repos\SimpleImageEditor\obj\x64\Debug\SimpleImageEditor.exe
+C:\Users\Kristian\source\repos\SimpleImageEditor\obj\x64\Debug\SimpleImageEditor.xml
+C:\Users\Kristian\source\repos\SimpleImageEditor\obj\x64\Debug\SimpleImageEditor.pdb
+C:\Users\Kristian\source\repos\SimpleImageEditor\obj\x64\Debug\SimpleImageEditor.ProjectForm.resources
+C:\Users\Kristian\source\repos\SimpleImageEditor\obj\x64\Debug\SimpleImageEditor.MainEditor.resources
+C:\Users\Kristian\source\repos\SimpleImageEditor\obj\x64\Debug\SimpleImageEditor.PreviewForm.resources
+C:\Users\Kristian\source\repos\SimpleImageEditor\obj\x64\Debug\SimpleImageEditor.StartForm.resources
